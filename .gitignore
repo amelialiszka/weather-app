@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# API config
+config.py
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
